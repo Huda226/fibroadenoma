@@ -1,0 +1,8 @@
+streamlit
+opencv-python-headless
+numpy
+pandas
+scikit-image
+torch
+torchvision
+reportlab
